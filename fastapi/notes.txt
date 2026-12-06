@@ -1,0 +1,10 @@
+url :mongodb+srv://admin:admin@eswar.blljssu.mongodb.net/?appName=eswar
+
+IP = 0.0.0.0/0
+username : admin
+pass : admin
+db name :college_db
+collection : students
+
+
+https://github.com/Yalliswar/fastapi-pipeline.git
